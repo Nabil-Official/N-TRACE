@@ -1,2 +1,227 @@
-import marshal,zlib,base64
-exec(marshal.loads(zlib.decompress(base64.b64decode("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"))))
+#!/usr/bin/env python3
+import os
+import sys
+import time
+import shutil
+import subprocess
+from modules.ip_tracer import trace_ip
+from modules.random_ip import generate_many
+
+WHITE = "\033[1;37m"
+GREY = "\033[0;37m"
+GREEN = "\033[1;32m"
+RED = "\033[1;31m"
+YELLOW = "\033[1;33m"
+CYAN = "\033[1;36m"
+RESET = "\033[0m"
+
+APP_NAME = "N-TRACE"
+AUTHOR = "Nabil Rahman"
+GITHUB = "github.com/Nabil-Official"
+VERSION = "v1.0.0"
+
+GRADIENT_STOPS = [
+    (99, 102, 241),
+    (45, 212, 191),
+]
+
+BANNER_ART = [
+    r" _   _       _____ ____      _    ____ _____ ",
+    r"| \ | |     |_   _|  _ \    / \  / ___| ____|",
+    r"|  \| | ____  | | | |_) |  / _ \| |   |  _|  ",
+    r"| |\  ||____| | | |  _  < / ___ \ |___| |___  ",
+    r"|_| \_|       |_| |_| \_\/_/   \_\____|_____|",
+]
+
+
+def lerp(a, b, t):
+    return a + (b - a) * t
+
+
+def gradient_color(t):
+    """t in [0,1] -> interpolated (r,g,b) across GRADIENT_STOPS."""
+    segments = len(GRADIENT_STOPS) - 1
+    pos = t * segments
+    i = min(int(pos), segments - 1)
+    local_t = pos - i
+    r1, g1, b1 = GRADIENT_STOPS[i]
+    r2, g2, b2 = GRADIENT_STOPS[i + 1]
+    return (
+        round(lerp(r1, r2, local_t)),
+        round(lerp(g1, g2, local_t)),
+        round(lerp(b1, b2, local_t)),
+    )
+
+
+def print_gradient_line(line, width):
+    out = []
+    for idx, ch in enumerate(line):
+        if ch == " ":
+            out.append(" ")
+            continue
+        r, g, b = gradient_color(idx / max(width - 1, 1))
+        out.append(f"\033[1m\033[38;2;{r};{g};{b}m{ch}{RESET}")
+    print("".join(out))
+
+
+def print_banner():
+    width = max(len(l) for l in BANNER_ART)
+    for line in BANNER_ART:
+        print_gradient_line(line, width)
+
+
+def clear():
+    os.system("clear" if os.name == "posix" else "cls")
+
+
+def pause():
+    input(f"\n{GREY}Press Enter to continue...{RESET}")
+
+
+def term_width(default=50):
+    try:
+        columns = shutil.get_terminal_size().columns
+    except Exception:
+        return default
+    return max(40, min(columns, 90))
+
+
+def box_top(width):
+    print(CYAN + "+" + "-" * (width - 2) + "+" + RESET)
+
+
+def box_bottom(width):
+    print(CYAN + "+" + "-" * (width - 2) + "+" + RESET)
+
+
+def box_divider(width):
+    print(CYAN + "+" + "-" * (width - 2) + "+" + RESET)
+
+
+def box_line(text, width, color=WHITE, center=False):
+    inner = width - 4
+    text = text.center(inner) if center else text.ljust(inner)
+    print(CYAN + "| " + RESET + color + text + RESET + CYAN + " |" + RESET)
+
+
+def print_info_box():
+    width = term_width()
+    box_top(width)
+    box_line(f"Version     {VERSION}", width, color=WHITE)
+    box_line(f"Created by  {AUTHOR}", width, color=WHITE)
+    box_line(f"GitHub      {GITHUB}", width, color=WHITE)
+    box_bottom(width)
+
+
+def print_header():
+    print_banner()
+    print()
+    print_info_box()
+
+
+def print_menu():
+    items = [
+        ("1", "IP-TRACER", "geolocation & ISP lookup for a public IP"),
+        ("2", "IP-PHISH", "capture the Target's IP Address"),
+        ("3", "RANDOM-IP-GENERATOR", "generate random public IPv4 addresses"),
+        ("4", "UPDATE", "check update instructions"),
+        ("5", "EXIT", "close N-TRACE"),
+    ]
+    width = term_width()
+    print()
+    box_top(width)
+    box_line("MAIN MENU", width, color=WHITE, center=True)
+    box_divider(width)
+    for number, label, desc in items:
+        inner = width - 4
+        label_field = f"{number}.".ljust(4) + label
+        box_line(label_field, width, color=GREEN)
+        if desc:
+            box_line(f"    {desc}", width, color=GREY)
+        box_line("", width)
+    box_bottom(width)
+
+
+def menu():
+    while True:
+        clear()
+        print_header()
+        print_menu()
+        print()
+        choice = input(f"{WHITE}Select : {RESET}").strip()
+
+        if choice == "1":
+            ip = input(f"{CYAN}Enter public IP (blank = your public IP): {RESET}").strip()
+            trace_ip(ip or None)
+            pause()
+        elif choice == "2":
+            script_path = os.path.join(
+                os.path.dirname(os.path.abspath(__file__)),
+                "modules",
+                "ip-phish",
+                "start.sh"
+            )
+
+            if os.path.isfile(script_path):
+                subprocess.run(["bash", script_path], check=False)
+                input("\\nPress Enter to return to N-TRACE menu...")
+            else:
+                print(RED + "[!] IP-PHISH script not found!" + RESET)
+                pause()
+        elif choice == "3":
+            try:
+                raw = input(f"{CYAN}How many random IPs do you want (max 50): {RESET}").strip()
+                count = int(raw) if raw else 1
+            except ValueError:
+                print(RED + "[!] Invalid number." + RESET)
+                pause()
+                continue
+            ips = generate_many(count)
+            print(f"\n{WHITE}Random IPv4 addresses:{RESET}\n")
+            for addr in ips:
+                print(f"  {GREEN}{addr}{RESET}")
+            pause()
+        elif choice == "4":
+             repo_dir = os.path.dirname(os.path.abspath(__file__))
+             git_dir = os.path.join(repo_dir, ".git")
+
+             if not os.path.isdir(git_dir):
+                print(RED + "\n[!] This copy wasn't installed via 'git clone'." + RESET)
+                print(GREY + "    Re-download N-TRACE from GitHub to enable auto-update." + RESET)
+                pause()
+                continue
+
+             if shutil.which("git") is None:
+                print(RED + "\n[!] git is not installed." + RESET)
+                if os.environ.get("PREFIX", "").find("com.termux") != -1:
+                   print(GREY + "    Run: pkg install git -y" + RESET)
+                else:
+                   print(GREY + "    Install git using your package manager." + RESET)
+                   pause()
+                   continue
+
+             print(CYAN + "\n[+] Checking for updates..." + RESET)
+             result = subprocess.run(
+                     ["git", "-C", repo_dir, "pull", "--ff-only"],
+             capture_output=True, text=True )
+             print(result.stdout.strip())
+             if result.returncode != 0:
+                print(RED + "[!] Update failed:" + RESET)
+                print(result.stderr.strip())
+             else:
+                print(GREEN + "[+] N-TRACE is up to date." + RESET)
+                pause()
+        elif choice == "5":
+            print(GREEN + "\n[+] N-TRACE closed." + RESET)
+            break
+        else:
+            print(RED + "[!] Invalid option." + RESET)
+            time.sleep(1)
+
+
+if __name__ == "__main__":
+    try:
+        menu()
+    except KeyboardInterrupt:
+        print("\n" + YELLOW + "[!] Interrupted." + RESET)
+        sys.exit(0)
